@@ -31,3 +31,17 @@ bin/
 
 ### Secrets ###
 config.properties
+
+### Superpowers ###
+.superpowers/
+
+### Node ###
+node_modules/
+package-lock.json
+
+### SvelteKit ###
+.svelte-kit/
+build/
+
+### Design docs (temporary) ###
+webdesign/
